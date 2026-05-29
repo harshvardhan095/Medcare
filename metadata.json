@@ -1,0 +1,6 @@
+{
+  "name": "Medcare AI",
+  "description": "An AI-powered clinical portal that gathers patient symptoms, demographics, and clinical history to predict potential medical conditions, explain physiological rationale, and offer tailored guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
